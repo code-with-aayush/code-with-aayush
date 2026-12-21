@@ -1,9 +1,9 @@
 
-<!-- AAYUSH.OS — PERSONAL DEVELOPER INTERFACE -->
+<!-- AAYUSH — PERSONAL DEVELOPER INTERFACE -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090B10,100:161F29&height=150&section=header&text=AAYUSH.OS&fontSize=65&fontColor=75E6B5&fontAlignY=43&desc=BUILD%20%2F%20AUTOMATE%20%2F%20CREATE&descSize=14&descAlignY=76"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090B10,100:161F29&height=150&section=header&text=AAYUSH&fontSize=65&fontColor=75E6B5&fontAlignY=43&desc=BUILD%20%2F%20AUTOMATE%20%2F%20CREATE&descSize=14&descAlignY=76"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=75E6B5&center=true&vCenter=true&width=600&lines=%3E+Initializing+developer+profile...;%3E+Building+with+artificial+intelligence;%3E+Turning+ideas+into+products;%3E+Always+in+build+mode." alt="Terminal animation"/>
 
@@ -454,6 +454,6 @@ software engineering opportunities and tech brand collaborations.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090B10,100:161F29&height=65&section=footer&text=DESIGNED%20TO%20BUILD.&fontSize=16&fontColor=75E6B5"/>
 
-<sub>AAYUSH.OS / PERSONAL DEVELOPER INTERFACE / v1.0</sub>
+<sub>AAYUSH / PERSONAL DEVELOPER INTERFACE / v1.0</sub>
 
 </div>
