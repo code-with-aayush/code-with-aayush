@@ -1,290 +1,324 @@
 
-<!-- ═══════════════════ HEADER ═══════════════════ -->
+<!-- AAYUSH.OS — PERSONAL DEVELOPER INTERFACE -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:142820,100:0D1117&height=180&text=AAYUSH%20PRABHAKAR&fontSize=42&fontColor=7EE787&fontAlignY=38&desc=Developer%20%2F%20AI%20Builder%20%2F%20Creator&descSize=16&descAlignY=65&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090B10,100:161F29&height=150&section=header&text=AAYUSH.OS&fontSize=65&fontColor=75E6B5&fontAlignY=43&desc=BUILD%20%2F%20AUTOMATE%20%2F%20CREATE&descSize=14&descAlignY=76"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=7EE787&center=true&vCenter=true&width=650&lines=Building+at+the+intersection+of+AI+and+software.;Turning+ideas+into+intelligent+products.;Exploring.+Building.+Creating.+Repeating." alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=75E6B5&center=true&vCenter=true&width=600&lines=%3E+Initializing+developer+profile...;%3E+Building+with+artificial+intelligence;%3E+Turning+ideas+into+products;%3E+Always+in+build+mode." alt="Terminal animation"/>
 
 <br/>
 
-<a href="https://instagram.com/aayushxverse"><img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=7EE787"/></a>
-<a href="https://linkedin.com/in/aayush-prabhakar-424276278"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=7EE787"/></a>
-<a href="https://youtube.com/@aayushxverse"><img src="https://img.shields.io/badge/YouTube-161B22?style=for-the-badge&logo=youtube&logoColor=7EE787"/></a>
-<a href="mailto:aayush.10a2@gmail.com"><img src="https://img.shields.io/badge/Contact-161B22?style=for-the-badge&logo=gmail&logoColor=7EE787"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=code-with-aayush&label=PROFILE+VIEWS&color=238636&style=flat-square"/>
-<img src="https://img.shields.io/github/followers/code-with-aayush?style=flat-square&color=238636&label=FOLLOWERS"/>
+<a href="https://github.com/code-with-aayush">
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-75E6B5?style=flat-square&labelColor=161B22"/>
+</a>
+<img src="https://img.shields.io/badge/LOCATION-INDIA-75E6B5?style=flat-square&labelColor=161B22"/>
+<img src="https://komarev.com/ghpvc/?username=code-with-aayush&label=VISITORS&color=75E6B5&style=flat-square"/>
 
 </div>
 
-<!-- ═══════════════════ ABOUT ═══════════════════ -->
+<!-- IDENTITY TERMINAL -->
 
-## `01` — Who am I?
+### `01` / Identity
 
 <table>
 <tr>
-<td width="30%" align="center" valign="middle">
+<td width="32%" align="center" valign="middle">
 
-<img src="./assets/profile.jpg" width="210" alt="Aayush Prabhakar"/>
+<img src="./assets/profile.jpg" width="220" alt="Aayush Prabhakar"/>
 
 <br/>
 
-<b>Aayush Prabhakar</b>
+**AAYUSH PRABHAKAR**
 
-<sub>AI Builder & Developer</sub>
+`AI Builder · Developer`
+
+<a href="https://instagram.com/aayushxverse">
+<img src="https://img.shields.io/badge/@aayushxverse-161B22?style=flat-square&logo=instagram&logoColor=75E6B5"/>
+</a>
 
 </td>
-<td width="70%" valign="middle">
+<td width="68%" valign="top">
 
-<pre>
+```yaml
 $ whoami
 
-Name       : Aayush Prabhakar
-Location   : India
-Education  : B.Tech CSE · 2027
-Profession : Software Developer
-Also       : Creator & Freelancer
-Focus      : AI, Agents & Automation
-Award      : Hackveda — 1st Place
-Status     : Always Building
-</pre>
+name: Aayush Prabhakar
+location: India
+education: B.Tech CSE [2027]
+
+roles:
+  - AI Builder
+  - Full Stack Developer
+  - Tech Content Creator
+  - Freelance Developer
+
+interests:
+  - Artificial Intelligence
+  - Agentic Systems
+  - AI-Assisted Development
+  - Business Automation
+
+achievement: Hackveda Winner
+status: Always Building
+```
 
 </td>
 </tr>
 </table>
 
-I'm a software developer, AI enthusiast, independent builder and tech content creator.
+> I build software, experiment with AI, create content and turn ideas into digital products. Currently exploring the intersection of intelligent systems, automation and entrepreneurship.
 
-I explore how artificial intelligence can transform the way we build software, automate businesses and create digital experiences. My work spans full-stack development, AI-powered applications, freelance projects and educational tech content.
+<!-- NAVIGATION -->
 
-Currently, I'm building an AI solutions agency while experimenting with emerging technologies and turning ideas into real-world products.
+<div align="center">
 
-> **I don't just use AI. I build with it.**
+<a href="https://linkedin.com/in/aayush-prabhakar-424276278/">
+<img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=75E6B5"/>
+</a>
+<a href="https://instagram.com/aayushxverse">
+<img src="https://img.shields.io/badge/INSTAGRAM-161B22?style=for-the-badge&logo=instagram&logoColor=75E6B5"/>
+</a>
+<a href="mailto:aayush.10a2@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT-161B22?style=for-the-badge&logo=gmail&logoColor=75E6B5"/>
+</a>
 
-<!-- ═══════════════════ WHAT I DO ═══════════════════ -->
+</div>
 
-## `02` — Areas of Focus
+---
+
+<!-- CORE MODULES -->
+
+### `02` / Core Modules
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### AI & Intelligent Systems
+**01 — AI ENGINEERING**
 
-Building AI-powered applications, experimenting with LLMs, autonomous agents and intelligent automation workflows.
+<img src="https://img.shields.io/badge/MODULE-AI__SYSTEMS-75E6B5?style=flat-square&labelColor=161B22"/>
 
-`LLMs` `AI Agents` `Generative AI`
+Building and experimenting with intelligent applications, AI agents, LLM integrations and automated workflows.
+
+`Generative AI` `LLMs` `Agents`
 
 </td>
 <td width="50%" valign="top">
 
-### Software Engineering
+**02 — SOFTWARE DEVELOPMENT**
 
-Developing modern full-stack applications, scalable backend systems, APIs and interactive digital experiences.
+<img src="https://img.shields.io/badge/MODULE-FULL__STACK-75E6B5?style=flat-square&labelColor=161B22"/>
 
-`Full Stack` `APIs` `Cloud`
+Developing full-stack applications, backend systems, APIs and functional digital products.
+
+`Frontend` `Backend` `Cloud`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Content & Creative Technology
+**03 — CREATOR STUDIO**
 
-Creating content around AI tools, AI-assisted coding, developer productivity and emerging technologies.
+<img src="https://img.shields.io/badge/MODULE-CONTENT-75E6B5?style=flat-square&labelColor=161B22"/>
 
-[Instagram ↗](https://instagram.com/aayushxverse) · [YouTube ↗](https://youtube.com/@aayushxverse)
+Creating content around AI tools, AI coding, emerging technologies and developer productivity.
+
+[Explore my content ↗](https://instagram.com/aayushxverse)
 
 </td>
 <td width="50%" valign="top">
 
-### Freelancing & Entrepreneurship
+**04 — INDEPENDENT WORK**
 
-Working on freelance development projects and building AI-powered solutions for real-world business problems.
+<img src="https://img.shields.io/badge/MODULE-FREELANCE-75E6B5?style=flat-square&labelColor=161B22"/>
 
-[Let's work together ↗](mailto:aayush.10a2@gmail.com)
+Working on freelance projects, developing AI-powered solutions and building an AI automation agency.
+
+[Work with me ↗](mailto:aayush.10a2@gmail.com)
 
 </td>
 </tr>
 </table>
 
-<!-- ═══════════════════ CURRENT FOCUS ═══════════════════ -->
+---
 
-## `03` — Currently in Build Mode
+<!-- AI LAB -->
 
-```yaml
-building:
-  - AI automation and solutions agency
-  - AI-integrated web applications
-  - Freelance development projects
-  - Personal brand and tech content
+### `03` / AI Research & Experimentation
 
-exploring:
-  - Agentic AI and autonomous systems
-  - Model Context Protocol (MCP)
-  - AI-assisted software engineering
-  - LLM integrations and automation
-  - Creative AI and rapid prototyping
+```python
+class AILab:
+    def __init__(self):
+        self.focus = [
+            "AI Agents",
+            "LLM Integrations",
+            "AI-Assisted Coding",
+            "Agentic Workflows",
+            "Intelligent Automation",
+            "Generative AI",
+            "Rapid Prototyping"
+        ]
 
-open_to:
-  - Innovative AI projects
-  - Freelance opportunities
-  - Open-source collaborations
-  - Startup opportunities
-  - Technology brand partnerships
+    def mission(self):
+        return "Build useful things with AI."
 ```
-
-<!-- ═══════════════════ AI LAB ═══════════════════ -->
-
-## `04` — AI Playground
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Generative_AI-161B22?style=for-the-badge&logoColor=7EE787"/>
-<img src="https://img.shields.io/badge/Agentic_AI-161B22?style=for-the-badge&logoColor=7EE787"/>
-<img src="https://img.shields.io/badge/LLMs-161B22?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MCP-161B22?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Automation-161B22?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-161B22?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Assisted_Coding-161B22?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Rapid_Prototyping-161B22?style=for-the-badge"/>
+**MODELS & AI PLATFORMS**
 
-<br/><br/>
+<br/>
 
-<b>AI Models & Platforms</b>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/ChatGPT-161B22?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/ChatGPT-161B22?style=for-the-badge&logo=openai&logoColor=75E6B5"/>
 <img src="https://img.shields.io/badge/Claude-161B22?style=for-the-badge&logo=anthropic&logoColor=D97757"/>
 <img src="https://img.shields.io/badge/Gemini-161B22?style=for-the-badge&logo=googlegemini&logoColor=4285F4"/>
 <img src="https://img.shields.io/badge/AWS_Bedrock-161B22?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900"/>
 
-<br/><br/>
+<br/>
 
-<b>AI Coding & Automation</b>
+**AI DEVELOPMENT & AUTOMATION**
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/Claude_Code-161B22?style=for-the-badge&logo=anthropic&logoColor=D97757"/>
 <img src="https://img.shields.io/badge/Cursor-161B22?style=for-the-badge&logo=cursor&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude_Code-161B22?style=for-the-badge&logo=anthropic&logoColor=D97757"/>
 <img src="https://img.shields.io/badge/GitHub_Copilot-161B22?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
 <img src="https://img.shields.io/badge/n8n-161B22?style=for-the-badge&logo=n8n&logoColor=EA4B71"/>
+<img src="https://img.shields.io/badge/MCP-161B22?style=for-the-badge&logoColor=75E6B5"/>
 
 </div>
 
-<!-- ═══════════════════ TECH STACK ═══════════════════ -->
+---
 
-## `05` — Development Environment
+<!-- TECH STACK -->
+
+### `04` / Development Environment
 
 <table>
 <tr>
 <td width="25%"><b>Languages</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=js,python,java,html,css&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=dark"/>
 </td>
 </tr>
 <tr>
-<td><b>Frontend</b></td>
+<td><b>Frameworks</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs&theme=dark"/>
-</td>
-</tr>
-<tr>
-<td><b>Backend</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,django,flask&theme=dark"/>
 </td>
 </tr>
 <tr>
 <td><b>Databases</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,sqlite&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,sqlite&theme=dark"/>
 </td>
 </tr>
 <tr>
-<td><b>Cloud & Deployment</b></td>
+<td><b>Cloud & DevTools</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=aws,cloudflare,vercel&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=aws,vercel,git,github,vscode&theme=dark"/>
 </td>
 </tr>
 <tr>
 <td><b>AI & Data</b></td>
 <td>
 <img src="https://skillicons.dev/icons?i=opencv,sklearn&theme=dark"/>
-<img src="https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=4DABCF"/>
+<img src="https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=75E6B5"/>
 </td>
 </tr>
 <tr>
-<td><b>Developer Tools</b></td>
+<td><b>Design & Hardware</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=figma,arduino,raspberrypi&theme=dark"/>
 </td>
 </tr>
 </table>
 
-<!-- ═══════════════════ PROJECTS ═══════════════════ -->
+---
 
-## `06` — Selected Projects
+<!-- PROJECT DIRECTORY -->
+
+### `05` / Selected Builds
+
+```text
+~/workspace/projects
+│
+├── neurowell/           AI Healthcare
+├── foodsaver/           Social Impact
+├── food-intelligence/   Computer Vision
+└── ai-call-assistant/   Intelligent Telephony
+```
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### NeuroWell
+**01 / NeuroWell**
 
-<sub>01 / AI HEALTHCARE</sub>
+<img src="https://img.shields.io/badge/DOMAIN-HEALTHCARE-75E6B5?style=flat-square&labelColor=161B22"/>
 
-Real-time patient vitals monitoring platform with AI-powered insights and interactive healthcare dashboards.
+Real-time patient vitals monitoring platform with AI-powered insights and interactive health dashboards.
 
-- Real-time data synchronization
+- Sub-second data synchronization
 - AI-powered vital-sign analysis
-- Historical health visualization
+- Historical data visualization
 
-`React` `Firebase` `Gemini AI` `AWS Bedrock`
+<img src="https://skillicons.dev/icons?i=react,firebase,aws&theme=dark"/>
+
+`Gemini AI` `AWS Bedrock`
 
 </td>
 <td width="50%" valign="top">
 
-### FoodSaver
+**02 / FoodSaver**
 
-<sub>02 / SOCIAL IMPACT</sub>
+<img src="https://img.shields.io/badge/DOMAIN-SOCIAL__IMPACT-75E6B5?style=flat-square&labelColor=161B22"/>
 
-Full-stack platform connecting food donors with NGOs to redistribute surplus food.
+Full-stack platform connecting food donors with NGOs to reduce food waste.
 
 - Role-based authentication
-- Dedicated user dashboards
-- Food listing and contribution tracking
+- Donor and NGO dashboards
+- Contribution tracking
 
-`Django` `Python` `SQLite` `Gemini AI`
+<img src="https://skillicons.dev/icons?i=python,django,sqlite&theme=dark"/>
+
+`Gemini AI` `Web Application`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Food Adulteration Detection
+**03 / Food Label Intelligence**
 
-<sub>03 / COMPUTER VISION</sub>
+<img src="https://img.shields.io/badge/DOMAIN-COMPUTER__VISION-75E6B5?style=flat-square&labelColor=161B22"/>
 
-AI-powered application for extracting and analyzing packaged food labels using computer vision and generative AI.
+AI-integrated application for analyzing packaged food labels and ingredients.
 
-`Python` `OpenCV` `OCR` `Flask` `Gemini AI`
+- OpenCV image capture
+- OCR text extraction
+- Generative AI analysis
+
+<img src="https://skillicons.dev/icons?i=python,opencv,flask&theme=dark"/>
+
+`OCR` `Gemini AI`
 
 </td>
 <td width="50%" valign="top">
 
-### AI Call Assistant
+**04 / AI Call Assistant**
 
-<sub>04 / VOICE AI</sub>
+<img src="https://img.shields.io/badge/DOMAIN-VOICE__AI-75E6B5?style=flat-square&labelColor=161B22"/>
 
-Technical research and initial development of an AI-powered calling feature during my internship at Sankar Group.
+Internship project at Sankar Group involving technical research and initial development of an AI-powered calling feature.
 
-`Voice AI` `Telephony` `Cloud Communication`
+- Telephony platform evaluation
+- Cloud communication research
+- AI integration planning
+
+`Voice AI` `Telephony` `Automation`
 
 </td>
 </tr>
@@ -293,45 +327,51 @@ Technical research and initial development of an AI-powered calling feature duri
 <div align="center">
 
 <a href="https://github.com/code-with-aayush?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Repositories-161B22?style=for-the-badge&logo=github&logoColor=7EE787"/>
+<img src="https://img.shields.io/badge/EXPLORE__WORKSPACE-161B22?style=for-the-badge&logo=github&logoColor=75E6B5"/>
 </a>
 
 </div>
 
-<!-- ═══════════════════ EXPERIENCE ═══════════════════ -->
+---
 
-## `07` — Experience & Milestones
+<!-- EXPERIENCE -->
+
+### `06` / Experience Log
+
+```diff
++ INDEPENDENT DEVELOPER
+  Freelance Development & AI Solutions
+  Ongoing
+
++ TECH CONTENT CREATOR
+  AI Tools / Coding / Emerging Technology
+  @aayushxverse
+
++ TECHNICAL PRODUCT ENGINEER INTERN
+  Sankar Group
+  September 2026 - October 2026
+
++ B.TECH COMPUTER SCIENCE ENGINEERING
+  Indraprastha Engineering College
+  2023 - 2027
+```
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Professional Experience
+**ACHIEVEMENT UNLOCKED**
 
-**Technical Product Engineer Intern**
+<img src="https://img.shields.io/badge/HACKVEDA-1ST__PLACE-75E6B5?style=for-the-badge&labelColor=161B22"/>
 
-Sankar Group
+Hackveda Hackathon Winner
 
-`September 2026 — October 2026`
-
-AI Call Assistant research, telephony integrations and initial product development.
-
-<br/>
-
-**Independent Developer & Creator**
-
-Freelance software development, AI solutions and technology content creation.
+Organized by AWS & IBM.
 
 </td>
 <td width="50%" valign="top">
 
-### Achievements
-
-<img src="https://img.shields.io/badge/Hackveda-1st_Place-238636?style=for-the-badge&logo=awesomelists&logoColor=white"/>
-
-Hackathon Winner — AWS & IBM
-
-### Certifications
+**VERIFIED LEARNING**
 
 - AWS Academy Cloud Foundations
 - Google Generative AI Fundamentals
@@ -341,93 +381,79 @@ Hackathon Winner — AWS & IBM
 </tr>
 </table>
 
-<!-- ═══════════════════ ANALYTICS ═══════════════════ -->
+---
 
-## `08` — Developer Analytics
+<!-- GITHUB TELEMETRY -->
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=code-with-aayush&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7EE787&icon_color=7EE787&text_color=C9D1D9&include_all_commits=true&count_private=true"/>
-
-<img width="49%" src="https://streak-stats.demolab.com/?user=code-with-aayush&hide_border=true&background=0D1117&ring=7EE787&fire=7EE787&currStreakLabel=7EE787&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"/>
-
-<br/><br/>
-
-<img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=code-with-aayush&layout=compact&hide_border=true&bg_color=0D1117&title_color=7EE787&text_color=C9D1D9&langs_count=8"/>
-
-<img width="56%" src="https://github-contributor-stats.vercel.app/api?username=code-with-aayush&limit=3&theme=dark&hide_border=true&combine_all_yearly_contributions=true"/>
-
-</div>
-
-<!-- ═══════════════════ CONTRIBUTIONS ═══════════════════ -->
-
-## `09` — Contribution Activity
+### `07` / Developer Telemetry
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=code-with-aayush&bg_color=0D1117&color=7EE787&line=7EE787&point=FFFFFF&area=true&area_color=238636&hide_border=true&custom_title=Development%20Activity"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=code-with-aayush&show_icons=true&hide_border=true&bg_color=10141C&title_color=75E6B5&icon_color=75E6B5&text_color=C9D1D9&include_all_commits=true&rank_icon=github"/>
 
-</div>
-
-<details>
-<summary><b>View GitHub Achievements</b></summary>
+<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=code-with-aayush&hide_border=true&background=10141C&ring=75E6B5&fire=75E6B5&currStreakLabel=75E6B5&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"/>
 
 <br/>
 
-<div align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=code-with-aayush&bg_color=10141C&color=75E6B5&line=75E6B5&point=FFFFFF&area=true&area_color=75E6B5&hide_border=true&custom_title=Contribution%20Telemetry"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=code-with-aayush&theme=matrix&no-frame=true&no-bg=true&margin-w=10&row=2&column=4"/>
+<br/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-with-aayush&layout=compact&hide_border=true&bg_color=10141C&title_color=75E6B5&text_color=C9D1D9&langs_count=8"/>
 
 </div>
 
-</details>
+---
 
-<!-- ═══════════════════ CONNECT ═══════════════════ -->
+<!-- CURRENT FOCUS -->
 
-## `10` — Let's Build Together
+### `08` / Running Processes
+
+```text
+PID    PROCESS                      STATUS
+001    AI Automation Agency         [BUILDING]
+002    Freelance Development        [ACTIVE]
+003    AI Content Creation          [ACTIVE]
+004    Agentic AI Exploration       [LEARNING]
+005    Product Development          [BUILDING]
+006    New AI Tools                 [TESTING]
+```
+
+---
+
+<!-- CONNECT -->
+
+### `09` / Establish Connection
 
 <div align="center">
 
-Interested in building something meaningful?
+**Building something interesting? Let's talk.**
 
-I'm open to freelance projects, AI integrations, software engineering opportunities, startup collaborations and technology brand partnerships.
+Available for freelance development, AI integrations,
+software engineering opportunities and tech brand collaborations.
 
 <br/>
 
 <a href="mailto:aayush.10a2@gmail.com">
-<img src="https://img.shields.io/badge/START_A_PROJECT-238636?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/START_A_PROJECT-75E6B5?style=for-the-badge&logo=gmail&logoColor=090B10"/>
 </a>
-
 <a href="https://instagram.com/aayushxverse">
-<img src="https://img.shields.io/badge/BRAND_COLLABORATIONS-161B22?style=for-the-badge&logo=instagram&logoColor=7EE787"/>
+<img src="https://img.shields.io/badge/CREATOR_COLLAB-161B22?style=for-the-badge&logo=instagram&logoColor=75E6B5"/>
 </a>
-
-<a href="https://linkedin.com/in/aayush-prabhakar-424276278">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-161B22?style=for-the-badge&logo=linkedin&logoColor=7EE787"/>
+<a href="https://linkedin.com/in/aayush-prabhakar-424276278/">
+<img src="https://img.shields.io/badge/CONNECT-161B22?style=for-the-badge&logo=linkedin&logoColor=75E6B5"/>
 </a>
-
-</div>
-
-<!-- ═══════════════════ FOOTER ═══════════════════ -->
-
----
-
-<div align="center">
-
-<pre>
-while curiosity:
-    learn()
-    build()
-    create()
-    repeat()
-</pre>
-
-<b>Building with AI. Creating with purpose.</b>
 
 <br/><br/>
 
-<sub>DESIGNED BY AAYUSH PRABHAKAR · ALWAYS IN BUILD MODE</sub>
+```text
+> End of transmission.
+> System remains online.
+> Always in build mode_
+```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:142820,100:0D1117&height=35&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090B10,100:161F29&height=65&section=footer&text=DESIGNED%20TO%20BUILD.&fontSize=16&fontColor=75E6B5"/>
+
+<sub>AAYUSH.OS / PERSONAL DEVELOPER INTERFACE / v1.0</sub>
 
 </div>
