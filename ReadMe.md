@@ -1,137 +1,242 @@
 
+<!-- PERSONAL WORKSPACE -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:163832,100:00C896&height=200&section=header&text=Aayush%20Prabhakar&fontSize=45&fontColor=FFFFFF&fontAlignY=35&desc=Developer%20%E2%80%A2%20AI%20Builder%20%E2%80%A2%20Creator&descSize=17&descAlignY=55"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3000&pause=1000&color=00C896&center=true&vCenter=true&width=600&lines=Building+with+AI;Full+Stack+Developer;Tech+Content+Creator;Freelancer+%26+Independent+Builder" alt="Typing SVG"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=101010&height=145&text=AAYUSH%20PRABHAKAR&fontSize=39&fontColor=F5F5F5&fontAlignY=42&desc=INDEPENDENT%20BUILDER%20%2F%20AI%20%2F%20ENGINEERING&descSize=12&descAlignY=72"/>
 
 <br/>
 
-<a href="https://instagram.com/aayushxverse"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://youtube.com/@aayushxverse"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-<a href="https://linkedin.com/in/aayush-prabhakar-424276278"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:aayush.10a2@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://instagram.com/aayushxverse">
+<img width="24" src="https://cdn.simpleicons.org/instagram/999999" alt="Instagram"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://youtube.com/@aayushxverse">
+<img width="27" src="https://cdn.simpleicons.org/youtube/999999" alt="YouTube"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://linkedin.com/in/aayush-prabhakar-424276278">
+<img width="24" src="https://cdn.simpleicons.org/linkedin/999999" alt="LinkedIn"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:aayush.10a2@gmail.com">
+<img width="24" src="https://cdn.simpleicons.org/gmail/999999" alt="Email"/>
+</a>
 
 </div>
-
-## About Me
-
-<img align="right" src="./profile.jpg" width="170" alt="Aayush Prabhakar"/>
-
-I'm a **Software Developer, AI Builder, Freelancer & Tech Content Creator.**
-
-- Building AI-powered products and automation solutions.
-- Exploring AI agents, AI coding and emerging AI tools.
-- Creating tech content at **[@aayushxverse](https://instagram.com/aayushxverse)**.
-- Building an AI solutions agency.
-- 🏆 Hackveda Hackathon Winner — AWS & IBM.
-
-**Build. Automate. Create. Repeat.**
-
-<br clear="all"/>
-
----
-
-## AI & Automation
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/ChatGPT-101010?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cursor-101010?style=for-the-badge&logo=cursor&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude_Code-161B22?style=for-the-badge&logo=anthropic&logoColor=D97757"/>
-<img src="https://img.shields.io/badge/GitHub_Copilot-101010?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS_Bedrock-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900"/>
-
-<br/><br/>
-
-`AI Agents` · `LLMs` · `MCP` · `AI Coding` · `Automation` · `Generative AI`
-
-</div>
-
----
-
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,python,java,html,css,react,nextjs,tailwind&theme=dark&perline=8"/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django,threejs,mongodb,mysql&theme=dark&perline=8"/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=firebase,aws,cloudflare,vercel,git,github,vscode,figma&theme=dark&perline=8"/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=opencv,sklearn,sqlite,arduino,raspberrypi&theme=dark&perline=8"/>
-
-</div>
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=code-with-aayush&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C896&icon_color=00C896&text_color=C9D1D9&include_all_commits=true&count_private=true"/>
-
-<img width="49%" src="https://streak-stats.demolab.com/?user=code-with-aayush&theme=dark&hide_border=true&background=0D1117&ring=00C896&fire=00C896&currStreakLabel=00C896"/>
-
-<br/><br/>
-
-<img width="38%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=code-with-aayush&layout=donut&hide_border=true&bg_color=0D1117&title_color=00C896&text_color=C9D1D9&langs_count=6"/>
-
-<img width="58%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=code-with-aayush&theme=github_dark&utcOffset=5.5"/>
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=code-with-aayush&bg_color=0D1117&color=00C896&line=00C896&point=FFFFFF&area=true&area_color=00C896&hide_border=true"/>
 
 <br/>
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=code-with-aayush&theme=github_dark"/>
+<!-- INTRODUCTION -->
 
-</div>
+<table>
+<tr>
+<td width="68%" valign="middle">
 
----
+<h2>Building beyond code.</h2>
 
-## Achievements
+Software developer, AI enthusiast, independent builder and tech content creator.
 
-<div align="center">
+Building intelligent applications, experimenting with emerging AI tools and working on freelance projects while building an AI solutions agency.
 
-<img src="https://img.shields.io/badge/Hackveda_Hackathon-1st_Place-FFD700?style=for-the-badge&logoColor=white"/>
+**AI · Engineering · Creativity**
+
+<sub>Hackveda Hackathon Winner / B.Tech CSE 2027</sub>
+
+</td>
+<td width="32%" align="center">
+
+<img src="./profile.jpg" width="200" alt="Aayush Prabhakar"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- AI TOOLKIT -->
+
+<h3>01 / Artificial Intelligence</h3>
+
+<p align="center">
+
+<img width="38" src="https://cdn.simpleicons.org/openai/A1A1AA" alt="OpenAI"/>
+&nbsp;&nbsp;&nbsp;
+<img width="38" src="https://cdn.simpleicons.org/anthropic/A1A1AA" alt="Anthropic"/>
+&nbsp;&nbsp;&nbsp;
+<img width="38" src="https://cdn.simpleicons.org/googlegemini/A1A1AA" alt="Gemini"/>
+&nbsp;&nbsp;&nbsp;
+<img width="38" src="https://cdn.simpleicons.org/cursor/A1A1AA" alt="Cursor"/>
+&nbsp;&nbsp;&nbsp;
+<img width="38" src="https://cdn.simpleicons.org/githubcopilot/A1A1AA" alt="GitHub Copilot"/>
+&nbsp;&nbsp;&nbsp;
+<img width="38" src="https://cdn.simpleicons.org/n8n/A1A1AA" alt="n8n"/>
+&nbsp;&nbsp;&nbsp;
+<img width="38" src="https://cdn.simpleicons.org/huggingface/A1A1AA" alt="Hugging Face"/>
+
+</p>
+
+<p align="center">
+<sub>LLMs &nbsp; / &nbsp; AI Agents &nbsp; / &nbsp; MCP &nbsp; / &nbsp; AI Coding &nbsp; / &nbsp; Automation</sub>
+</p>
+
+<br/>
+
+<!-- DEVELOPMENT STACK -->
+
+<h3>02 / Engineering Toolkit</h3>
+
+<p align="center">
+
+<img width="34" src="https://cdn.simpleicons.org/javascript/A1A1AA" alt="JavaScript"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/python/A1A1AA" alt="Python"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/openjdk/A1A1AA" alt="Java"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/html5/A1A1AA" alt="HTML"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/react/A1A1AA" alt="React"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/nextdotjs/A1A1AA" alt="Next.js"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/tailwindcss/A1A1AA" alt="Tailwind CSS"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/threedotjs/A1A1AA" alt="Three.js"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=code-with-aayush&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7"/>
+<img width="34" src="https://cdn.simpleicons.org/nodedotjs/A1A1AA" alt="Node.js"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/express/A1A1AA" alt="Express"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/fastapi/A1A1AA" alt="FastAPI"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/flask/A1A1AA" alt="Flask"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/django/A1A1AA" alt="Django"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/mongodb/A1A1AA" alt="MongoDB"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/mysql/A1A1AA" alt="MySQL"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/firebase/A1A1AA" alt="Firebase"/>
+
+<br/><br/>
+
+<img width="34" src="https://cdn.simpleicons.org/amazonwebservices/A1A1AA" alt="AWS"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/cloudflare/A1A1AA" alt="Cloudflare"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/vercel/A1A1AA" alt="Vercel"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/git/A1A1AA" alt="Git"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/github/A1A1AA" alt="GitHub"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/opencv/A1A1AA" alt="OpenCV"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/numpy/A1A1AA" alt="NumPy"/>
+&nbsp;&nbsp;
+<img width="34" src="https://cdn.simpleicons.org/figma/A1A1AA" alt="Figma"/>
+
+</p>
+
+<br/>
+
+<!-- DEVELOPMENT ACTIVITY -->
+
+<h3>03 / Development Activity</h3>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=code-with-aayush&bg_color=0D1117&color=A1A1AA&line=D4D4D8&point=FFFFFF&area=true&area_color=525252&hide_border=true&hide_title=true&radius=8" alt="Contribution activity"/>
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=code-with-aayush&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E4E4E7&icon_color=A1A1AA&text_color=A1A1AA&include_all_commits=true&hide_rank=true" alt="GitHub statistics"/>
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=code-with-aayush&layout=compact&hide_border=true&bg_color=0D1117&title_color=E4E4E7&text_color=A1A1AA&langs_count=6" alt="Most used languages"/>
+
+<br/>
+
+<img width="100%" src="https://streak-stats.demolab.com/?user=code-with-aayush&hide_border=true&background=0D1117&stroke=303030&ring=A1A1AA&fire=E4E4E7&currStreakLabel=A1A1AA&sideLabels=A1A1AA&currStreakNum=E4E4E7&sideNums=E4E4E7&dates=71717A" alt="Contribution streak"/>
 
 </div>
+
+<br/>
+
+<!-- SELECTED WORK -->
+
+<h3>04 / Selected Work</h3>
+
+<table>
+<tr>
+<td width="50%">
+
+<b>NeuroWell</b>
+
+<br/>
+
+<sub>AI-powered healthcare monitoring</sub>
+
+</td>
+<td width="50%">
+
+<b>FoodSaver</b>
+
+<br/>
+
+<sub>Technology for social impact</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+<b>Food Intelligence</b>
+
+<br/>
+
+<sub>Computer vision & generative AI</sub>
+
+</td>
+<td width="50%">
+
+<b>AI Call Assistant</b>
+
+<br/>
+
+<sub>Voice AI & telephony integration</sub>
+
+</td>
+</tr>
+</table>
+
+<p align="right">
+<a href="https://github.com/code-with-aayush?tab=repositories">Explore repositories ↗</a>
+</p>
+
+<br/>
+
+<!-- FOOTER -->
 
 ---
 
 <div align="center">
 
-### Let's build something together.
-
-<a href="mailto:aayush.10a2@gmail.com"><img src="https://img.shields.io/badge/Available_for_Freelance_%26_Collaborations-00C896?style=for-the-badge&logoColor=white"/></a>
+<sub>AVAILABLE FOR FREELANCE WORK & CREATIVE COLLABORATIONS</sub>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=code-with-aayush&label=Profile%20Views&color=00C896&style=flat-square"/>
+<a href="mailto:aayush.10a2@gmail.com"><b>Let's build something meaningful ↗</b></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:163832,100:00C896&height=100&section=footer"/>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=code-with-aayush&label=Visitors&color=555555&style=flat-square" alt="Profile views"/>
+
+<br/>
+
+<sub>© AAYUSH PRABHAKAR</sub>
 
 </div>
